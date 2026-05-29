@@ -1,0 +1,6 @@
+{
+  "name": "Student Balance Hub",
+  "description": "An interactive companion to help students recognize the mental, physical, and social impacts of academic stress, self-assess early signs, and practice balance techniques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
